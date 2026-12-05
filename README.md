@@ -64,4 +64,5 @@ dotfiles/
 - [zoxide](011-zoxide/README.md)
 - [nvm](012-nvm/README.md)
 - [asdf](013-asdf/README.md)
+- [uv](014-uv/README.md)
 - [zsh](999-zsh/README.md)
